@@ -1,5 +1,5 @@
 Protocolo de internet que surgió con el fin de luchar contra las limitaciones de IPv4, como su falta de direcciones que se hará evidente con el tiempo. Un proyecto creado por IETF (Internet Engineering Task Force).
-<img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/IPv6.jpg" height="250" width="100%">
+<img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/IPv6.jpg" height="200" width="100%">
 
 
 ## ¿Cómo funciona?
