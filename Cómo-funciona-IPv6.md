@@ -2,8 +2,11 @@ Protocolo de internet que surgió con el fin de luchar contra las limitaciones d
 
 
 ## ¿Cómo funciona?
-***
-Este tipo de direccionamiento no trajo grandes mejoras al IPv4, pero trajo con sigo prácticamente un espacio de direcciones infinito al utilizar 128 bits, es decir este protocolo cuenta con 340.282.366.920.938.463.463.374.607.431.768.211.456 direcciones. El IPv6 se representa de la siguiente manera x : x : x : x : x : x : x : x, en donde cada una de las x, representa una 16 bits, por lo tanto las direcciones IPv6 van desde 0000:0000:0000:0000:0000:0000:0000:0000 a f f f f : f f f f : f f f f : f f f f : f f f f : f f f f : f f f f : f f f f
+
+Este tipo de direccionamiento no trajo grandes mejoras al IPv4, pero trajo con sigo prácticamente un espacio de direcciones infinito al utilizar 128 bits, es decir este protocolo cuenta con 340.282.366.920.938.463.463.374.607.431.768.211.456 direcciones. El IPv6 se representa de la siguiente manera x : x : x : x : x : x : x : x, en donde cada una de las x, representa una 16 bits, por lo tanto las direcciones IPv6 van desde 0000:0000:0000:0000:0000:0000:0000:0000 a f f f f : f f f f : f f f f : f f f f : f f f f : f f f f : f f f f : f f f f. Pero además de este formato existen 2 posibles abreviaciones que se pueden hacer como por ejemplo:
+* Eliminar los ceros a la izquierda, por ejemplo, la dirección 2765:0000:0032:0000:0005:0300:300c:326b se puede escribir como 2765:0:32:0:5:300:300c:326b.
+* Se puede usar el signo “::” en lugar una serie de 0, por ejemplo, la dirección 4306:f:0:0:0:0:0:3c3 se puede escribir de la siguiente manera; 4306:f::3c3
+
 
 
 
