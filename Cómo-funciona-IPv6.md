@@ -22,6 +22,7 @@ El IPv6 se divide en 3 categorías.La dirección de difusión simple es cuando c
 2. Eliminación de la NAT
 3. Mejor comunicación entre dispositivos de punto a punto
 4. Se siguen utilizando las capas de transporte TCP, UDP.
+5. Configuración IP más sencilla
 
 ## Desventajas
 1. El cambio de IPv4 a IPv6 puede ser algo costoso para los proveedores.
