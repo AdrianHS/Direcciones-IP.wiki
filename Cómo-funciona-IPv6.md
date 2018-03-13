@@ -1,1 +1,1 @@
-sada
+Protocolo de internet que surgió con el fin de luchar contra las limitaciones de IPv4, como su falta de direcciones que se hará evidente con el tiempo. Un proyecto creado por IETF (Internet Engineering Task Force), 
