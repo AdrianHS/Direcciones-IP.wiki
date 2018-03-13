@@ -29,4 +29,8 @@ El IPv6 se divide en 3 categorías.La dirección de difusión simple es cuando c
 2. La asignación de direcciones aún esta en sus primeras etapas. 
 3. La filtración de paquetes en IPv6 
 
+
+***
+
+
 * [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/IPv4) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Porqu%C3%A9-implementar-IPv6)
