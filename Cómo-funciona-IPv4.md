@@ -6,8 +6,11 @@ IPv4 o Internet Protocol version 4, constituye la primera versión del protocolo
 
 # Cómo funciona IPv4
 
+Una dirección IPv4 consiste en un número de 32 bits separados en 4 octetos, normalmente en notación decimal y separados por dos puntos. Cada octeto puede tomar 256 valores diferentes, y es por eso que existe una limitante en cuanto a la cantidad de IPv4 que pueden existir, 4.3 millones de direcciones aproximadamente.
 
 # Ejemplos
+
+<img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv4-2.png">
 
 # Ventajas
  
