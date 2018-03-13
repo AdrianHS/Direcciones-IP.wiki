@@ -1,1 +1,1 @@
-sdf
+* [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/Porqu%C3%A9-implementar-IPv6) 
