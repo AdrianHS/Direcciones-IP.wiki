@@ -28,4 +28,5 @@ El IPv6 se divide en 3 categorías.La dirección de difusión simple es cuando c
 1. El cambio de IPv4 a IPv6 puede ser algo costoso para los proveedores.
 2. La asignación de direcciones aún esta en sus primeras etapas. 
 3. La filtración de paquetes en IPv6 
-* [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/C%C3%B3mo-funciona-IPv4) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Ejemplo-de-IPv4-y-IPv6)
+
+* [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/IPv4) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Porqu%C3%A9-implementar-IPv6)
