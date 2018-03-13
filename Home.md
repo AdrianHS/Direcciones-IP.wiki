@@ -1,4 +1,4 @@
-![](https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/IP.jpg)
+![](https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/IP.jpg)=30x30
 * [Presentación del grupo](https://github.com/AdrianHS/Direcciones-IP/wiki/Presentaci%C3%B3n-del-grupo)
 * [IPv4](https://github.com/AdrianHS/Direcciones-IP/wiki/C%C3%B3mo-funciona-IPv4)
 * [IPv6](https://github.com/AdrianHS/Direcciones-IP/wiki/C%C3%B3mo-funciona-IPv6)
