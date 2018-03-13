@@ -26,7 +26,19 @@ Las IPv4 que se utilizan en redes privadas no se pueden comunicar directamente c
 ~~~
 
 # Ventajas
- 
+
+* Direcciones mas cortas que la IPv6.
+* Configuración manual.
+* En estos momentos es la mas utilizada.
+* Formato de cabecera mas grande.
+
 # Desventajas
+
+* La cantidad de direcciones que se agota cada vez más.
+* No posee seguridad.
+* Limita el crecimiento del Internet.
+
+
+***
 
 * [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/Presentaci%C3%B3n-del-grupo) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/IPv6)
