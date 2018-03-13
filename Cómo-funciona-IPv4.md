@@ -10,7 +10,7 @@ Una dirección IPv4 consiste en un número de 32 bits separados en 4 octetos, no
 
 # Ejemplos
 
-<img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv4-2.png">
+<img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv4-2.png" height="250" width="350">
 
 # Ventajas
  
