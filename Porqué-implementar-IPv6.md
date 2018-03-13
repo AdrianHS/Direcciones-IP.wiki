@@ -1,3 +1,5 @@
-https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv6-2.jpg
+![](https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv6-2.jpg)
+
+El utilizar IPv6 es una cuestión de adaptación al futuro, se tiene previsto que las reservas de direcciones IPv4 se agotan en el 2020, si seguimos utilizando el mismo tipo de direccionamiento simplemente no va a dar a basto para todas las futuras conexiones, el IoT va a ser la tendencia del futuro, en donde cada objeto esté conectado a internet, si seguimos con IPv4 no va a ver tantas IPs para estos dispositivos, pero con IPv6 las conexiones son prácticamente infinitas, cada usuario va a tener asignado un bloque de IPv6 para que puede asignar de por vida, además las conexiones entre dispositivos va a ser más directa gracias a la eliminación del NAT.
 
 * [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/Ventajas-y-Desventajas) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Referencias)
