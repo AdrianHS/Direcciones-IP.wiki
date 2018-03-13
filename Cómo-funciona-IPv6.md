@@ -8,7 +8,7 @@ Este tipo de direccionamiento no trajo grandes mejoras al IPv4, pero trajo con s
 * Eliminar los ceros a la izquierda, por ejemplo, la dirección 2765:0000:0032:0000:0005:0300:300c:326b se puede escribir como 2765:0:32:0:5:300:300c:326b.
 * Se puede usar el signo “::” en lugar una serie de 0, por ejemplo, la dirección 4306:f:0:0:0:0:0:3c3 se puede escribir de la siguiente manera; 4306:f::3c3
 
-
+El IPv6 se divide en 3 categorías.La dirección de difusión simple es cuando cada dispositivo tiene una dirección única, tienen como prefijo fe80::/10, y son para uso local. La direccion de difusion indiferente son un conjunto de interfaces, que pueden o no estar ubicadas en lugares diferentes pero comparten la misma dirección, cuando un paquete es enviado solo el miembro más cercano al grupo lo recibe. La dirección de difusión múltiple, esta es un conjunto de interfaces ubicadas en distintos lugares, utiliza el prefijo ff, cuando se envía un paquete, cada miembro del grupo recibe una copia de este.
 
 
 * [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/C%C3%B3mo-funciona-IPv4) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Ejemplo-de-IPv4-y-IPv6)
