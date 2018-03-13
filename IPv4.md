@@ -17,10 +17,12 @@ Las IPv4 que se utilizan en redes privadas no se pueden comunicar directamente c
 
 <img src="https://github.com/AdrianHS/Direcciones-IP/blob/master/Imagenes/ipv4-2.png" height="250" width="350">
 
-`255.0.0.0/8     Clase A con prefijo CIDR
-255.255.0.0/16     Clase B con prefijo CIDR
-255.255.255.0/24    Clase C con prefijo CIDR
-11000000.10101000.00000000.00000001    Binario`
+~~~
+255.0.0.0/8                              Clase A con prefijo CIDR
+255.255.0.0/16                           Clase B con prefijo CIDR
+255.255.255.0/24                         Clase C con prefijo CIDR
+10101100.00010000.11111110.00000001      Binario
+~~~
 
 # Ventajas
  
