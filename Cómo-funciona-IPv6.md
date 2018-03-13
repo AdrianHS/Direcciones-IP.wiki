@@ -17,5 +17,14 @@ El IPv6 se divide en 3 categorías.La dirección de difusión simple es cuando c
 6564: 6: 23: f0ff: f532:5:21:f4
 3::f432
 ~~~
+## Ventajas
+1. Gran cantidad de direcciones, así poder abastecer a todos los dispositivos de IoT
+2. Eliminación de la NAT
+3. Mejor comunicación entre dispositivos de punto a punto
+4. Se siguen utilizando las capas de transporte TCP, UDP.
 
+## Desventajas
+1. El cambio de IPv4 a IPv6 puede ser algo costoso para los proveedores.
+2. La asignación de direcciones aún esta en sus primeras etapas. 
+3. La filtración de paquetes en IPv6 
 * [Anterior](https://github.com/AdrianHS/Direcciones-IP/wiki/C%C3%B3mo-funciona-IPv4) <--------> [Siguiente](https://github.com/AdrianHS/Direcciones-IP/wiki/Ejemplo-de-IPv4-y-IPv6)
